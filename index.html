@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A simple country-music song, written as a teen experiencing first love.">
+  <meta name="description" content="Your Eyes — two arrangements of a simple country-music song, written as a teen experiencing first love.">
   <title>Your Eyes</title>
   <style>
     :root {
@@ -48,6 +48,25 @@
       line-height: 1.6;
     }
 
+    section {
+      margin: 2rem auto 0;
+      max-width: 34rem;
+      text-align: left;
+    }
+
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.25rem;
+      font-weight: normal;
+      text-align: center;
+    }
+
+    section p {
+      margin-bottom: 1rem;
+      font-size: 0.98rem;
+      text-align: center;
+    }
+
     audio {
       display: block;
       width: 100%;
@@ -66,10 +85,22 @@
     <h1>Your Eyes</h1>
     <p>A simple country-music song, written as a teen experiencing first love.</p>
 
-    <audio controls preload="metadata">
-      <source src="Your%20eyes.wav" type="audio/wav">
-      Your browser does not support audio playback.
-    </audio>
+    <section aria-labelledby="version-1">
+      <h2 id="version-1">Version 1 — Original Arrangement</h2>
+      <audio controls preload="metadata">
+        <source src="Your%20eyes.wav" type="audio/wav">
+        Your browser does not support audio playback.
+      </audio>
+    </section>
+
+    <section aria-labelledby="version-2">
+      <h2 id="version-2">Version 2 — Revised Arrangement</h2>
+      <p>With a spoken closing and female wordless vocalizations.</p>
+      <audio controls preload="metadata">
+        <source src="Your%20Eyes%20Make%20Me%20Happy.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+      </audio>
+    </section>
 
     <footer>Your Eyes</footer>
   </main>
